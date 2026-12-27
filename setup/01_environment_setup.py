@@ -1,4 +1,3 @@
-# Databricks notebook source
 # =============================================================================
 # Project       : NYC Taxi ETL
 # Script        : 01_environment_setup.py
